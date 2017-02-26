@@ -13,7 +13,7 @@
 
 ## How to get started？
 
-- Deploy using click [here]()
-- Developer click [here]()
+- Deploy using click [here](1.how-to-use-tale)
+- Developer click [here](2.-run-with-development-environment)
 
 If you are in the installation or use of the process can not solve the problem can be sent to biezhi.me@gmail.com
